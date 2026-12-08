@@ -29,8 +29,8 @@ data/poster_n           # the movie poster for each film (n = index)
 | `Genre`             | Genre(s)                   | string  | names separated by `; `     | empty          | TMDB       | 
 | `Language`          | Original language          | string  | ISO 639-1 (e.g. `en`, `fr`) | `xx`           | TMDB       | 
 | `TMDB rating`       | Average TMDB user rating   | float   | 0–10                        | empty          | TMDB       | 
-| `My rating`         | My rating, doubled         | float   | 1–10 in steps of 1          | empty          | Letterboxd | 
-| `Rating difference` | My rating - TMDB rating    | float   | 1–10 in steps of 1          | empty          | Own        | 
+| `My rating`         | My rating, doubled         | float   | 2–10 from 1-5               | empty          | Letterboxd | 
+| `Rating difference` | My rating - TMDB rating    | float   | 0–10                        | empty          | Own        | 
 | `File`              | Filepath to the poster     | string  | text                        | never missing  | Own        | 
 | `Poster source`     | TMDB page of the film      | string  | URL                         | never missing  | TMDB       | 
 
