@@ -1,0 +1,326 @@
+TMDB ID,Movie,Year,Director,Genre,Language,TMDB rating,My rating,Rating difference,File,Poster source
+25699,Man on the Roof,1976,Bo Widerberg,Thriller; Action; Crime,sv,7.2,10,2.8,data/poster_25699.jpg,https://image.tmdb.org/t/p/original/5qFlUGPLD1BQEuNc3oSOI6ZC8WH.jpg
+16852,When the Raven Flies,1984,Hrafn Gunnlaugsson,Action; Drama; History,is,6.6,8,1.4000000000000004,data/poster_16852.jpg,https://image.tmdb.org/t/p/original/5o5JDusORcQnpLiPONakdIbIQEs.jpg
+78,Blade Runner,1982,Ridley Scott,Science Fiction; Drama; Thriller,en,7.9,10,2.0999999999999996,data/poster_78.jpg,https://image.tmdb.org/t/p/original/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg
+57976,Little Dieter Needs to Fly,1997,Werner Herzog,Documentary,en,7.5,10,2.5,data/poster_57976.jpg,https://image.tmdb.org/t/p/original/2sLpyYytu0Dbymzs3skxOCRHKkl.jpg
+1040,The Leopard,1963,Luchino Visconti,Drama,it,7.7,8,0.2999999999999998,data/poster_1040.jpg,https://image.tmdb.org/t/p/original/riSUxwoK3xjkOgy6YJSvPhi7cO6.jpg
+8422,Rocco and His Brothers,1960,Luchino Visconti,Drama; Romance; Crime,it,8.0,10,2.0,data/poster_8422.jpg,https://image.tmdb.org/t/p/original/pngL8AraChIDOiWnKF2o3S9kJzJ.jpg
+392820,Gimme Danger,2016,Jim Jarmusch,Documentary; Music,en,6.9,6,-0.9000000000000004,data/poster_392820.jpg,https://image.tmdb.org/t/p/original/8YHqUETRBIFza756s8kcuU8XhEQ.jpg
+11657,Le Cercle Rouge,1970,Jean-Pierre Melville,Crime; Drama; Thriller,fr,7.6,10,2.4000000000000004,data/poster_11657.jpg,https://image.tmdb.org/t/p/original/w56La43IJnGpLepgqfGCAZsbQPp.jpg
+120467,The Grand Budapest Hotel,2014,Wes Anderson,Comedy; Drama,en,8.0,8,0.0,data/poster_120467.jpg,https://image.tmdb.org/t/p/original/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg
+5511,Le Samouraï,1967,Jean-Pierre Melville,Crime; Thriller; Drama,fr,7.8,10,2.2,data/poster_5511.jpg,https://image.tmdb.org/t/p/original/5Fa6o5nfUPEatQ9b3OwEvdEdR7T.jpg
+9929,Asterix and Cleopatra,1968,René Goscinny; Albert Uderzo,Family; Animation; Adventure; Comedy,fr,6.9,8,1.0999999999999996,data/poster_9929.jpg,https://image.tmdb.org/t/p/original/gNpKAmWFsCiWKKx39Ap8pF7EWQg.jpg
+336,"Duck, You Sucker",1971,Sergio Leone,Western,it,7.7,8,0.2999999999999998,data/poster_336.jpg,https://image.tmdb.org/t/p/original/nWmAtZf83qpOai0fzehf7Hn1S3R.jpg
+17295,The Battle of Algiers,1966,Gillo Pontecorvo,Drama; War; History,it,7.9,8,0.09999999999999964,data/poster_17295.jpg,https://image.tmdb.org/t/p/original/2p3AFtOHFvP6OeVMqlnL1zLKOqL.jpg
+62,2001: A Space Odyssey,1968,Stanley Kubrick,Science Fiction; Mystery; Adventure,en,8.0,8,0.0,data/poster_62.jpg,https://image.tmdb.org/t/p/original/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg
+42124,Burden of Dreams,1982,Les Blank,Documentary,en,7.6,8,0.40000000000000036,data/poster_42124.jpg,https://image.tmdb.org/t/p/original/qJuD9yZ7Mn9QCVqKO9WarNNYo4R.jpg
+8416,The Conformist,1970,Bernardo Bertolucci,Drama,it,7.6,10,2.4000000000000004,data/poster_8416.jpg,https://image.tmdb.org/t/p/original/nLJjFRqIJAK8qz0OKYnpKCblZNK.jpg
+46595,The Great Ecstasy of Woodcarver Steiner,1974,Werner Herzog,Documentary,de,7.2,8,0.7999999999999998,data/poster_46595.jpg,https://image.tmdb.org/t/p/original/adKS727o4EkX0pxdfNo3B3bDdah.jpg
+31058,Bitter Rice,1949,Giuseppe De Santis,Drama; Crime,it,7.5,8,0.5,data/poster_31058.jpg,https://image.tmdb.org/t/p/original/9vvbZgbkfE7urqQXRNiONmvYTtF.jpg
+501,Grizzly Man,2005,Werner Herzog,Documentary,en,7.5,8,0.5,data/poster_501.jpg,https://image.tmdb.org/t/p/original/zuZWpcuye25rpsiZ4XzsAvmLDHG.jpg
+307,"Rome, Open City",1945,Roberto Rossellini,Drama; War,it,8.0,8,0.0,data/poster_307.jpg,https://image.tmdb.org/t/p/original/ijGV4v8JxgbNzgEhqKdzHdaZn8a.jpg
+9659,Mad Max,1979,George Miller,Action; Thriller; Science Fiction,en,6.7,6,-0.7000000000000002,data/poster_9659.jpg,https://image.tmdb.org/t/p/original/5LrI4GiCSrChgkdskVZiwv643Kg.jpg
+103,Taxi Driver,1976,Martin Scorsese,Crime; Drama,en,8.1,8,-0.09999999999999964,data/poster_103.jpg,https://image.tmdb.org/t/p/original/ekstpH614fwDX8DUln1a2Opz0N8.jpg
+4909,The Day of the Jackal,1973,Fred Zinnemann,Action; Thriller,en,7.5,8,0.5,data/poster_4909.jpg,https://image.tmdb.org/t/p/original/vThgcb3JOj99yETg8WChuci4LV2.jpg
+463272,Johnny English Strikes Again,2018,David Kerr,Action; Adventure; Comedy,en,6.3,6,-0.2999999999999998,data/poster_463272.jpg,https://image.tmdb.org/t/p/original/tCBxnZwLiY1BOKw3tH6AxHZdqPh.jpg
+400728,Unknown Soldier,2017,Aku Louhimies,War; Drama,fi,7.4,8,0.5999999999999996,data/poster_400728.jpg,https://image.tmdb.org/t/p/original/dR37hrF6YDMSJCT4r30tOYzVath.jpg
+8879,Pale Rider,1985,Clint Eastwood,Western; Drama,en,7.2,6,-1.2000000000000002,data/poster_8879.jpg,https://image.tmdb.org/t/p/original/kpAN5WnDEVWYzMDPkXHTbrDQuak.jpg
+10772,Django,1966,Sergio Corbucci,Action; Western,it,7.2,8,0.7999999999999998,data/poster_10772.jpg,https://image.tmdb.org/t/p/original/XO7MrV0nsDlBWLjfM5ekiGgjyt.jpg
+10747,The Outlaw Josey Wales,1976,Clint Eastwood,Western,en,7.5,8,0.5,data/poster_10747.jpg,https://image.tmdb.org/t/p/original/92BZIFPbyCPNhExyFScxA3xF1dy.jpg
+9394,They Call Me Trinity,1970,Enzo Barboni,Action; Comedy; Western,it,7.5,6,-1.5,data/poster_9394.jpg,https://image.tmdb.org/t/p/original/9wpvCdjqqz3VxYkMn5QwDUXhQW6.jpg
+576,The Wild Bunch,1969,Sam Peckinpah,Western,en,7.6,8,0.40000000000000036,data/poster_576.jpg,https://image.tmdb.org/t/p/original/8j9yEC3xjy1PJDSizIbaxcHaSph.jpg
+12698,The Fog of War,2003,Errol Morris,Documentary,en,7.7,6,-1.7000000000000002,data/poster_12698.jpg,https://image.tmdb.org/t/p/original/m1dEnkrdJGBSLeAyJepuGrU9sNI.jpg
+337170,American Made,2017,Doug Liman,Comedy; Crime; Drama,en,6.9,4,-2.9000000000000004,data/poster_337170.jpg,https://image.tmdb.org/t/p/original/23ILgoPSO5ShKcTZOuiTVfqFAUB.jpg
+3,Shadows in Paradise,1986,Aki Kaurismäki,Drama; Romance,fi,7.3,10,2.7,data/poster_3.jpg,https://image.tmdb.org/t/p/original/nj01hspawPof0mJmlgfjuLyJuRN.jpg
+2000,"Aguirre, the Wrath of God",1972,Werner Herzog,History; Adventure; Drama,de,7.4,10,2.5999999999999996,data/poster_2000.jpg,https://image.tmdb.org/t/p/original/zU1FLiGJw3m3iFrakwA0SzFvIPV.jpg
+43445,La Terra Trema,1948,Luchino Visconti,Drama,it,7.8,8,0.20000000000000018,data/poster_43445.jpg,https://image.tmdb.org/t/p/original/cVK1GmzkLkVutFT9fFt6V6CripQ.jpg
+346,Seven Samurai,1954,Akira Kurosawa,Action; Drama,ja,8.5,10,1.5,data/poster_346.jpg,https://image.tmdb.org/t/p/original/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg
+11645,Ran,1985,Akira Kurosawa,Action; Drama; History,ja,8.0,8,0.0,data/poster_11645.jpg,https://image.tmdb.org/t/p/original/dGgiXMWDcS5aJTBEFu7bmaQPNox.jpg
+9256,Kopps,2003,Josef Fares,Action; Comedy,sv,6.4,6,-0.40000000000000036,data/poster_9256.jpg,https://image.tmdb.org/t/p/original/uKHXQGqnr1pVfKWv8vGPgWusWuE.jpg
+520758,Chicken Run: Dawn of the Nugget,2023,Sam Fell,Family; Animation; Adventure; Comedy,en,6.9,6,-0.9000000000000004,data/poster_520758.jpg,https://image.tmdb.org/t/p/original/eImY0cjbH0bll8EXSqxqEZIZcmY.jpg
+36557,Casino Royale,2006,Martin Campbell,Adventure; Action; Thriller,en,7.6,8,0.40000000000000036,data/poster_36557.jpg,https://image.tmdb.org/t/p/original/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg
+11165,Tora! Tora! Tora!,1970,Richard Fleischer; Kinji Fukasaku; Toshio Masuda,War; History; Drama,en,7.2,6,-1.2000000000000002,data/poster_11165.jpg,https://image.tmdb.org/t/p/original/c311sN931DixuZRer0JGYCwpx9N.jpg
+9318,Asterix in Britain,1986,Pino Van Lamsweerde,Family; Animation; Adventure; Comedy,fr,6.8,8,1.2000000000000002,data/poster_9318.jpg,https://image.tmdb.org/t/p/original/10L5R1l03MqDx36e0LJ99NKLGD3.jpg
+517731,3 Faces,2018,Jafar Panahi,Drama,fa,6.7,6,-0.7000000000000002,data/poster_517731.jpg,https://image.tmdb.org/t/p/original/clpmeXLRg65zGGP1zoyYOLIakQG.jpg
+58416,"Take Care of Your Scarf, Tatjana",1994,Aki Kaurismäki,Comedy; Romance,fi,6.8,6,-0.7999999999999998,data/poster_58416.jpg,https://image.tmdb.org/t/p/original/AdYTwhIAx4SK14euoQxvcRRsjGw.jpg
+2,Ariel,1988,Aki Kaurismäki,Drama; Romance; Crime,fi,7.1,8,0.9000000000000004,data/poster_2.jpg,https://image.tmdb.org/t/p/original/ojDg0PGvs6R9xYFodRct2kdI6wC.jpg
+43379,Miracle in Milan,1951,Vittorio De Sica,Comedy; Fantasy; Drama,it,7.3,8,0.7000000000000002,data/poster_43379.jpg,https://image.tmdb.org/t/p/original/9l47FSwRvu0IETKjDVpZ2INbqvI.jpg
+206647,Spectre,2015,Sam Mendes,Action; Adventure; Thriller,en,6.6,6,-0.5999999999999996,data/poster_206647.jpg,https://image.tmdb.org/t/p/original/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg
+531,The Wrong Trousers,1993,Nick Park,Animation; Comedy; Family,en,7.8,8,0.20000000000000018,data/poster_531.jpg,https://image.tmdb.org/t/p/original/mV8SDTjkxrDxu0a0egvFz1lRPU7.jpg
+14320,Great Expectations,1946,David Lean,Drama; Romance,en,7.3,8,0.7000000000000002,data/poster_14320.jpg,https://image.tmdb.org/t/p/original/ynaFuVvW2jaG06pMV67dOhzMYfJ.jpg
+11475,Leningrad Cowboys Go America,1989,Aki Kaurismäki,Comedy; Music,fi,6.9,6,-0.9000000000000004,data/poster_11475.jpg,https://image.tmdb.org/t/p/original/rYI5IAKwqOl6nPcAYL58VzI0EXN.jpg
+9486,Johnny English,2003,Peter Howitt,Adventure; Action; Comedy,en,6.3,6,-0.2999999999999998,data/poster_9486.jpg,https://image.tmdb.org/t/p/original/mmzW88tnkB2MnOV3Un2F9IUxSnZ.jpg
+26259,Come Drink with Me,1966,King Hu,Action; Adventure,zh,6.7,8,1.2999999999999998,data/poster_26259.jpg,https://image.tmdb.org/t/p/original/MEXsJvDs9WuA6C7JaXmfxt2Xfn.jpg
+986280,Fallen Leaves,2023,Aki Kaurismäki,Romance; Drama; Comedy,fi,7.1,8,0.9000000000000004,data/poster_986280.jpg,https://image.tmdb.org/t/p/original/9ayYOpeqHhxfHHUoyt3kXzznECO.jpg
+147,The 400 Blows,1959,François Truffaut,Drama,fr,8.0,10,2.0,data/poster_147.jpg,https://image.tmdb.org/t/p/original/12PuU23kkDLvTd0nb8hMlE3oShB.jpg
+54178,The One-Armed Swordsman,1967,Chang Cheh,Action; Drama,zh,6.9,6,-0.9000000000000004,data/poster_54178.jpg,https://image.tmdb.org/t/p/original/5uUwl2cB4O7NmDFsKCmZkYTtVGO.jpg
+21964,Five Fingers of Death,1972,Jeong Chang-hwa,Action; Drama,zh,6.7,8,1.2999999999999998,data/poster_21964.jpg,https://image.tmdb.org/t/p/original/iAEd4aorPPLwbMNTYsQXLelHclo.jpg
+922,Dead Man,1995,Jim Jarmusch,Drama; Fantasy; Western,en,7.3,10,2.7,data/poster_922.jpg,https://image.tmdb.org/t/p/original/jX3wGBVoYoAY3IixBpwYk1fjT4z.jpg
+1059,The Hidden Fortress,1958,Akira Kurosawa,Drama; Action; Adventure,ja,8.0,8,0.0,data/poster_1059.jpg,https://image.tmdb.org/t/p/original/uQHej0cFJHwSuaENizIZpYtsuNa.jpg
+11878,Yojimbo,1961,Akira Kurosawa,Drama; Thriller,ja,8.1,8,-0.09999999999999964,data/poster_11878.jpg,https://image.tmdb.org/t/p/original/tN7kYPjRhDolpui9sc9Eq9n5b2O.jpg
+11712,Sanjuro,1962,Akira Kurosawa,Drama; Action; Comedy,ja,7.9,10,2.0999999999999996,data/poster_11712.jpg,https://image.tmdb.org/t/p/original/zW47oIH3bc3ggmmmzTvKqM4Fqjk.jpg
+11953,Kagemusha,1980,Akira Kurosawa,Action; Drama; History; War,ja,7.8,6,-1.7999999999999998,data/poster_11953.jpg,https://image.tmdb.org/t/p/original/fJgqj9s8HNZz9zwX6femVJn8HEB.jpg
+15383,Army of Shadows,1969,Jean-Pierre Melville,Drama; Thriller,fr,7.9,8,0.09999999999999964,data/poster_15383.jpg,https://image.tmdb.org/t/p/original/aqNZWM9bspt8zaDvVRIRiWxRVJ7.jpg
+8290,Don't Look Now... We're Being Shot At!,1966,Gérard Oury,Comedy; War,fr,7.9,8,0.09999999999999964,data/poster_8290.jpg,https://image.tmdb.org/t/p/original/91l4Sf3WJwrb0tSVPsOqnBXG8E6.jpg
+43195,Senso,1954,Luchino Visconti,Romance; Drama; War,it,7.2,6,-1.2000000000000002,data/poster_43195.jpg,https://image.tmdb.org/t/p/original/iyWApADv4UD9KtVQvJ1mkKn9WXV.jpg
+598,City of God,2002,Fernando Meirelles,Drama; Crime,pt,8.4,8,-0.40000000000000036,data/poster_598.jpg,https://image.tmdb.org/t/p/original/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg
+50569,The Boxer from Shantung,1972,Chang Cheh; Pao Hsueh-Li,Action; Crime; Drama,zh,6.9,6,-0.9000000000000004,data/poster_50569.jpg,https://image.tmdb.org/t/p/original/2gXphwegja8ccflsDaFqcf6g587.jpg
+11841,The 36th Chamber of Shaolin,1978,Lau Kar-leung,Action; Adventure,zh,7.5,4,-3.5,data/poster_11841.jpg,https://image.tmdb.org/t/p/original/ldLQCM3TdzOlprGtnKz02noIXsQ.jpg
+74295,Crime and Punishment,1983,Aki Kaurismäki,Crime; Drama,fi,6.9,8,1.0999999999999996,data/poster_74295.jpg,https://image.tmdb.org/t/p/original/2z9EotczX6EY2oxhHU6PnpDmrrI.jpg
+59388,Calamari Union,1985,Aki Kaurismäki,Comedy; Drama,fi,7.0,6,-1.0,data/poster_59388.jpg,https://image.tmdb.org/t/p/original/1rS3Rl17upvBEnaUE67lCPowDEs.jpg
+64690,Drive,2011,Nicolas Winding Refn,Drama; Thriller; Crime,en,7.6,10,2.4000000000000004,data/poster_64690.jpg,https://image.tmdb.org/t/p/original/602vevIURmpDfzbnv5Ubi6wIkQm.jpg
+11524,Thief,1981,Michael Mann,Crime; Thriller; Drama,en,7.2,6,-1.2000000000000002,data/poster_11524.jpg,https://image.tmdb.org/t/p/original/bpjRGwfYJ71bU0hNhLIz7g3t6Oy.jpg
+4816,Ghost Dog: The Way of the Samurai,1999,Jim Jarmusch,Crime; Drama,en,7.4,8,0.5999999999999996,data/poster_4816.jpg,https://image.tmdb.org/t/p/original/gjcl07r9zgQ9tVo9alyHmysPFfX.jpg
+14257,Delusions of Grandeur,1971,Gérard Oury,Comedy; History,fr,7.4,8,0.5999999999999996,data/poster_14257.jpg,https://image.tmdb.org/t/p/original/uJtEs9WRqyEREvdkS470n593z03.jpg
+2786,Pierrot le Fou,1965,Jean-Luc Godard,Drama; Romance; Crime,fr,7.3,8,0.7000000000000002,data/poster_2786.jpg,https://image.tmdb.org/t/p/original/i124H6iQB4CawrgFW9aZaZs7OBO.jpg
+7974,The Match Factory Girl,1990,Aki Kaurismäki,Drama,fi,7.4,6,-1.4000000000000004,data/poster_7974.jpg,https://image.tmdb.org/t/p/original/zHfabvr3RKEbNfksFBs2Cder91i.jpg
+48169,The Mercenary,1968,Sergio Corbucci,Western; Comedy; Drama,it,6.9,8,1.0999999999999996,data/poster_48169.jpg,https://image.tmdb.org/t/p/original/gIRRNEpkZg41syNBw0phpQfXa3C.jpg
+2330,Taxi,1998,Gérard Pirès,Action; Comedy; Crime; Adventure,fr,6.7,4,-2.7,data/poster_2330.jpg,https://image.tmdb.org/t/p/original/egBxj3ude84theXc3cLbBHrWOkQ.jpg
+11829,Trinity Is Still My Name,1971,Enzo Barboni,Comedy; Western,it,7.4,6,-1.4000000000000004,data/poster_11829.jpg,https://image.tmdb.org/t/p/original/oRd5Zb2MJEvBBxvyh3gVe6d4cAl.jpg
+37316,A Bullet for the General,1967,Damiano Damiani,Western,it,6.6,8,1.4000000000000004,data/poster_37316.jpg,https://image.tmdb.org/t/p/original/mKJtHftfsLwz8y8XMb8gPdxoBKJ.jpg
+256,Antoine and Colette,1962,François Truffaut,Romance; Drama; Comedy,fr,7.2,8,0.7999999999999998,data/poster_256.jpg,https://image.tmdb.org/t/p/original/nfP8J7pv75KOAliIM3RG7h6Zos5.jpg
+194088,Chess of the Wind,1976,Mohammad Reza Aslani,Drama; Mystery; Thriller,fa,7.1,8,0.9000000000000004,data/poster_194088.jpg,https://image.tmdb.org/t/p/original/c91Dtd2bIaKRSvw2xl0TWG4WTNj.jpg
+25866,The Sucker,1965,Gérard Oury,Comedy; Crime,fr,7.4,6,-1.4000000000000004,data/poster_25866.jpg,https://image.tmdb.org/t/p/original/kGFE3U01sMApp5Q7h0akEvdTwPK.jpg
+7975,I Hired a Contract Killer,1990,Aki Kaurismäki,Comedy; Crime; Drama; Romance,en,6.9,6,-0.9000000000000004,data/poster_7975.jpg,https://image.tmdb.org/t/p/original/p343X7QppeByj9Sz6i003jNkens.jpg
+31344,The 317th Platoon,1965,Pierre Schoendoerffer,War; History; Drama,fr,7.3,10,2.7,data/poster_31344.jpg,https://image.tmdb.org/t/p/original/h4IzUHwC9IqfO6TNwHkwtDVcAke.jpg
+365620,Ferrari,2023,Michael Mann,History; Drama,en,6.4,2,-4.4,data/poster_365620.jpg,https://image.tmdb.org/t/p/original/LyCOcGqOTyTmaXu2TK8LfGveIb.jpg
+761,The Wing or the Thigh?,1976,Claude Zidi,Comedy,fr,7.2,6,-1.2000000000000002,data/poster_761.jpg,https://image.tmdb.org/t/p/original/ywkIu5l3iAgPZvLFEVBDYxLouH8.jpg
+92657,Lick the Star,1998,Sofia Coppola,Drama,en,5.9,6,0.09999999999999964,data/poster_92657.jpg,https://image.tmdb.org/t/p/original/kyMHq9xj9CQwwCSBZpvcHg7voJ8.jpg
+134,"O Brother, Where Art Thou?",2000,Joel Coen,Adventure; Comedy; Crime,en,7.3,8,0.7000000000000002,data/poster_134.jpg,https://image.tmdb.org/t/p/original/2YztYilviFCYcEtDAnrOstUWGie.jpg
+58925,Mr. Klein,1976,Joseph Losey,Mystery; Drama; Thriller,fr,7.2,10,2.8,data/poster_58925.jpg,https://image.tmdb.org/t/p/original/6FRa43WgyhIXzMYLO3yxDb0OY6O.jpg
+22383,The Professionals,1966,Richard Brooks,Western; Adventure; Action,en,7.1,6,-1.0999999999999996,data/poster_22383.jpg,https://image.tmdb.org/t/p/original/sH4Clw7QrtH23xl9o4sOpHNkRIz.jpg
+218500,The Ballad of Gregorio Cortez,1982,Robert M. Young,Western; History,en,7.0,8,1.0,data/poster_218500.jpg,https://image.tmdb.org/t/p/original/nU5xLRQBn1nLqhW9UumdRQTGjbF.jpg
+58496,Senna,2010,Asif Kapadia,Documentary,en,8.1,10,1.9000000000000004,data/poster_58496.jpg,https://image.tmdb.org/t/p/original/nZbLCbRoP6iJq5sr8daHQzjnzFh.jpg
+682110,My Octopus Teacher,2020,Pippa Ehrlich; James Reed,Documentary,en,7.9,4,-3.9000000000000004,data/poster_682110.jpg,https://image.tmdb.org/t/p/original/hvTVZb7hBC8tZAGoEhH5eiMJu2B.jpg
+162451,Portrait: Werner Herzog,1986,Werner Herzog,Documentary,de,7.1,6,-1.0999999999999996,data/poster_162451.jpg,https://image.tmdb.org/t/p/original/7FlBcT50GARAxBDZrNO8XfLMC4W.jpg
+2011,Persepolis,2007,Vincent Paronnaud; Marjane Satrapi,Animation; Drama,fr,7.9,10,2.0999999999999996,data/poster_2011.jpg,https://image.tmdb.org/t/p/original/aU8i2QAdTyRR1nYb36Gq51xXP8p.jpg
+105,Back to the Future,1985,Robert Zemeckis,Adventure; Comedy; Science Fiction,en,8.3,8,-0.3000000000000007,data/poster_105.jpg,https://image.tmdb.org/t/p/original/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg
+1052,Blow-Up,1966,Michelangelo Antonioni,Drama; Mystery; Thriller,en,7.3,4,-3.3,data/poster_1052.jpg,https://image.tmdb.org/t/p/original/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg
+9028,The Great Silence,1968,Sergio Corbucci,Western; Drama,it,7.5,8,0.5,data/poster_9028.jpg,https://image.tmdb.org/t/p/original/3kpxS7SZMyYSXvhDnmxQXOOxiTM.jpg
+466420,Killers of the Flower Moon,2023,Martin Scorsese,Crime; History; Drama,en,7.4,6,-1.4000000000000004,data/poster_466420.jpg,https://image.tmdb.org/t/p/original/dB6Krk806zeqd0YNp2ngQ9zXteH.jpg
+3777,Throne of Blood,1957,Akira Kurosawa,Drama; History,ja,7.9,6,-1.9000000000000004,data/poster_3777.jpg,https://image.tmdb.org/t/p/original/zaZFMNxJST0TtPd68yF7fNt1he8.jpg
+315162,Puss in Boots: The Last Wish,2022,Joel Crawford,Animation; Adventure; Fantasy; Comedy; Family,en,8.2,6,-2.1999999999999993,data/poster_315162.jpg,https://image.tmdb.org/t/p/original/kuf6dutpsT0vSVehic3EZIqkOBt.jpg
+1026227,There's Still Tomorrow,2023,Paola Cortellesi,History; Comedy; Drama,it,8.0,8,0.0,data/poster_1026227.jpg,https://image.tmdb.org/t/p/original/4Hi7yjiQjokEDStT1MOj5rPgRfW.jpg
+82,Miami Vice,2006,Michael Mann,Action; Crime; Thriller,en,6.2,8,1.7999999999999998,data/poster_82.jpg,https://image.tmdb.org/t/p/original/1KGD2g0wOc7WBfHc5G19reLHQxk.jpg
+104237,Dragon Inn,1967,King Hu,Action; Adventure,zh,7.4,6,-1.4000000000000004,data/poster_104237.jpg,https://image.tmdb.org/t/p/original/x1EVgOjZ4gfnRTFSZIsr1UoAx0W.jpg
+24382,Big Deal on Madonna Street,1958,Mario Monicelli,Comedy; Crime,it,8.1,8,-0.09999999999999964,data/poster_24382.jpg,https://image.tmdb.org/t/p/original/f5OxD8Nl0pR3DcYHtYhHRfpsmjl.jpg
+6609,Keoma,1976,Enzo G. Castellari,Western; Action; Drama,it,6.8,6,-0.7999999999999998,data/poster_6609.jpg,https://image.tmdb.org/t/p/original/9Dq0J0mNkUM7SatXzZr7QRciZa5.jpg
+11305,Mystery Train,1989,Jim Jarmusch,Comedy,en,7.3,6,-1.2999999999999998,data/poster_11305.jpg,https://image.tmdb.org/t/p/original/f11xq7dBGhz9UDc3dabldAGeXVH.jpg
+8366,Manitou's Shoe,2001,Michael Herbig,Western; Comedy; Adventure,de,6.8,4,-2.8,data/poster_8366.jpg,https://image.tmdb.org/t/p/original/5vliuDzm4Mxzsu25VefoLZZMQ7w.jpg
+469,Stranger Than Paradise,1984,Jim Jarmusch,Comedy; Drama,en,7.2,8,0.7999999999999998,data/poster_469.jpg,https://image.tmdb.org/t/p/original/Q9wdlNjBOti4JhAjAQXphzShw3.jpg
+1554,Down by Law,1986,Jim Jarmusch,Crime; Drama; Comedy,en,7.4,8,0.5999999999999996,data/poster_1554.jpg,https://image.tmdb.org/t/p/original/4IyxoUQ7BB5kcSd7gASe2dTyWu7.jpg
+991610,Invasion,2024,Bobby Boermans,Action; Drama; Thriller,nl,5.3,4,-1.2999999999999998,data/poster_991610.jpg,https://image.tmdb.org/t/p/original/wgg7V0xYmkKZjLQtYkToz4jDg1F.jpg
+8429,Paisan,1946,Roberto Rossellini,Drama; War,it,7.5,8,0.5,data/poster_8429.jpg,https://image.tmdb.org/t/p/original/r5IGAFASCXmp8m51vUbER3WwVcB.jpg
+28212,La Vie de Bohème,1992,Aki Kaurismäki,Drama; Romance,fr,7.5,6,-1.5,data/poster_28212.jpg,https://image.tmdb.org/t/p/original/wBd8ZCQY3uW1dDLIzXwAmHsvB5B.jpg
+44154,A Touch of Zen,1970,King Hu,Action; Adventure; Fantasy,zh,7.6,6,-1.5999999999999996,data/poster_44154.jpg,https://image.tmdb.org/t/p/original/pgveqayMFUIZbFqN87ghiKmmxt3.jpg
+3175,Barry Lyndon,1975,Stanley Kubrick,Drama; History,en,8.0,8,0.0,data/poster_3175.jpg,https://image.tmdb.org/t/p/original/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg
+9846,To Live and Die in L.A.,1985,William Friedkin,Crime; Thriller; Action,en,7.1,6,-1.0999999999999996,data/poster_9846.jpg,https://image.tmdb.org/t/p/original/2iW3pSihBIhXjnBQmUJ0mAiZbB5.jpg
+8214,Drifting Clouds,1996,Aki Kaurismäki,Drama,fi,7.6,8,0.40000000000000036,data/poster_8214.jpg,https://image.tmdb.org/t/p/original/xxzuKTo3RNyyUGXghfVkeiSbVDt.jpg
+370755,Paterson,2016,Jim Jarmusch,Drama,en,7.1,8,0.9000000000000004,data/poster_370755.jpg,https://image.tmdb.org/t/p/original/AuJ1ZlfqwuAr9H5Qr1U9KILylse.jpg
+329,Jurassic Park,1993,Steven Spielberg,Adventure; Science Fiction,en,8.0,8,0.0,data/poster_329.jpg,https://image.tmdb.org/t/p/original/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg
+620,Ghostbusters,1984,Ivan Reitman,Comedy; Fantasy,en,7.5,6,-1.5,data/poster_620.jpg,https://image.tmdb.org/t/p/original/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg
+255,Stolen Kisses,1968,François Truffaut,Comedy; Drama; Romance,fr,7.3,8,0.7000000000000002,data/poster_255.jpg,https://image.tmdb.org/t/p/original/5qHh1Vp2TOOX5IaTVt4wyT8OTnR.jpg
+1103,Escape from New York,1981,John Carpenter,Action; Thriller; Science Fiction,en,7.0,6,-1.0,data/poster_1103.jpg,https://image.tmdb.org/t/p/original/vH9llaphjAssRGi0k7e75tD40Ce.jpg
+10674,Mulan,1998,Tony Bancroft; Barry Cook,Animation; Family; Adventure,en,7.9,8,0.09999999999999964,data/poster_10674.jpg,https://image.tmdb.org/t/p/original/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg
+8810,Mad Max 2,1981,George Miller,Action; Thriller; Science Fiction,en,7.4,8,0.5999999999999996,data/poster_8810.jpg,https://image.tmdb.org/t/p/original/l1KVEhkGDpWRzQ0VqIhZqDDuOim.jpg
+43372,Bellissima,1951,Luchino Visconti,Drama,it,7.8,8,0.20000000000000018,data/poster_43372.jpg,https://image.tmdb.org/t/p/original/Ao5l92i1QPYq3Na98cffLInFsGB.jpg
+56373,Day of Anger,1967,Tonino Valerii,Western; Action; Drama,it,7.1,6,-1.0999999999999996,data/poster_56373.jpg,https://image.tmdb.org/t/p/original/2TYZtE3BXP1LvktbkMb45mbd42G.jpg
+4946,The Swimming Pool,1969,Jacques Deray,Drama; Thriller,fr,7.0,8,1.0,data/poster_4946.jpg,https://image.tmdb.org/t/p/original/pIR9bZM0bN1TwM1tppP7wZ2eJrL.jpg
+24188,Il Sorpasso,1962,Dino Risi,Drama; Comedy; Adventure,it,8.2,10,1.8000000000000007,data/poster_24188.jpg,https://image.tmdb.org/t/p/original/4h1ckrJQVcQYjeOkqS8i9BqZ9MI.jpg
+7294,The Man Without a Past,2002,Aki Kaurismäki,Drama; Romance,fi,7.4,8,0.5999999999999996,data/poster_7294.jpg,https://image.tmdb.org/t/p/original/9tBepCujkyNg1qM52MsaJfDkIRw.jpg
+9355,Mad Max Beyond Thunderdome,1985,George Miller; George Ogilvie,Action; Adventure; Science Fiction,en,6.2,6,-0.20000000000000018,data/poster_9355.jpg,https://image.tmdb.org/t/p/original/jJlxcEVVUHnrUeEkQ0077VeHQpb.jpg
+29259,Le Trou,1960,Jacques Becker,Drama; Thriller; Crime,fr,8.2,10,1.8000000000000007,data/poster_29259.jpg,https://image.tmdb.org/t/p/original/xyZhiOz5NHVBUKlpioxjwajy7pm.jpg
+11368,Blood Simple,1984,Joel Coen,Crime; Drama; Thriller,en,7.2,8,0.7999999999999998,data/poster_11368.jpg,https://image.tmdb.org/t/p/original/n8D1gVXUgmW4kkDzUzzoezAmUUa.jpg
+482,Shaft,1971,Gordon Parks,Crime; Thriller; Drama; Action,en,6.4,6,-0.40000000000000036,data/poster_482.jpg,https://image.tmdb.org/t/p/original/7PSuOC3HI6Alf9NIlXppaxyfqqB.jpg
+111,Scarface,1983,Brian De Palma,Action; Crime; Drama,en,8.2,4,-4.199999999999999,data/poster_111.jpg,https://image.tmdb.org/t/p/original/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg
+271,Ronia: The Robber's Daughter,1984,Tage Danielsson,Adventure; Drama; Fantasy; Family,sv,7.0,10,3.0,data/poster_271.jpg,https://image.tmdb.org/t/p/original/u94w3NUNOYa3Wk4PXfzwI4lWnM0.jpg
+11697,The Man Who Shot Liberty Valance,1962,John Ford,Western,en,7.8,6,-1.7999999999999998,data/poster_11697.jpg,https://image.tmdb.org/t/p/original/4C1R0LEivLjbv3swAzJfzh0tzXl.jpg
+4034,That Man from Rio,1964,Philippe de Broca,Adventure; Action; Comedy,fr,7.3,8,0.7000000000000002,data/poster_4034.jpg,https://image.tmdb.org/t/p/original/AhaUqqHTIMSXG6WOMRCreitQ1ZX.jpg
+58764,Lapland Odyssey,2010,Dome Karukoski,Comedy,fi,6.5,6,-0.5,data/poster_58764.jpg,https://image.tmdb.org/t/p/original/3Xx7ozeiCRXcfyNZPi9KZEaDMZF.jpg
+56343,A Difficult Life,1961,Dino Risi,Comedy; Drama,it,8.0,8,0.0,data/poster_56343.jpg,https://image.tmdb.org/t/p/original/uZSG01kHYoCj2EF19KjvKktDmO8.jpg
+9387,Conan the Barbarian,1982,John Milius,Adventure; Fantasy; Action,en,6.8,6,-0.7999999999999998,data/poster_9387.jpg,https://image.tmdb.org/t/p/original/qw2A587Ee61IwcSOLNFRhuOACZZ.jpg
+110415,Snowpiercer,2013,Bong Joon Ho,Action; Science Fiction; Drama,ko,6.9,6,-0.9000000000000004,data/poster_110415.jpg,https://image.tmdb.org/t/p/original/kw6YQudA0TMcNmGUGy5XIw7zbnV.jpg
+41057,Lost Command,1966,Mark Robson,Action; War,en,6.2,6,-0.20000000000000018,data/poster_41057.jpg,https://image.tmdb.org/t/p/original/fDC55I2v1WbtK3V0E7sTW1Hn0a9.jpg
+8672,My Best Fiend,1999,Werner Herzog,Documentary,de,7.4,8,0.5999999999999996,data/poster_8672.jpg,https://image.tmdb.org/t/p/original/osoW8CtE9zuCK7Bre0cnVsoXQjY.jpg
+10363,Purple Noon,1960,René Clément,Crime; Drama; Thriller,fr,7.6,6,-1.5999999999999996,data/poster_10363.jpg,https://image.tmdb.org/t/p/original/xGVRU34izQwG8YQNfVOSfKPhD3S.jpg
+17685,King of Hearts,1966,Philippe de Broca,Comedy; Drama; War,fr,6.9,8,1.0999999999999996,data/poster_17685.jpg,https://image.tmdb.org/t/p/original/7RekNiu247cWDPfSqMyX77Yoez4.jpg
+8072,Alphaville,1965,Jean-Luc Godard,Drama; Science Fiction; Mystery,fr,6.9,8,1.0999999999999996,data/poster_8072.jpg,https://image.tmdb.org/t/p/original/fFJP3D5fJDFxN7ChqSye1DZ0fTL.jpg
+656285,Shine Your Eyes,2020,Matias Mariani,Drama,pt,7.1,6,-1.0999999999999996,data/poster_656285.jpg,https://image.tmdb.org/t/p/original/l2oFJQpO5hwVQOKCOdxJewe7n4W.jpg
+258071,"Brasilia, Contradictions of a New City",1968,Joaquim Pedro de Andrade,Documentary,pt,7.7,8,0.2999999999999998,data/poster_258071.jpg,https://image.tmdb.org/t/p/original/j8Zynm9ZTr3SonYRJStGOLyq1rn.jpg
+42242,Swashbuckler,1976,James Goldstone,Adventure; Action; Comedy,en,6.2,6,-0.20000000000000018,data/poster_42242.jpg,https://image.tmdb.org/t/p/original/yeC8gs83BJfs1NENk5sPNyXGGxm.jpg
+19596,Electric Dreams,1984,Steve Barron,Romance; Science Fiction; Comedy,en,6.4,6,-0.40000000000000036,data/poster_19596.jpg,https://image.tmdb.org/t/p/original/2XWmN9EXYrHSRDvkAV9VhvngHGn.jpg
+275,Fargo,1996,Joel Coen,Crime; Drama; Thriller,en,7.8,8,0.20000000000000018,data/poster_275.jpg,https://image.tmdb.org/t/p/original/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg
+165,Back to the Future Part II,1989,Robert Zemeckis,Adventure; Comedy; Science Fiction,en,7.8,6,-1.7999999999999998,data/poster_165.jpg,https://image.tmdb.org/t/p/original/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg
+1379,Lights in the Dusk,2006,Aki Kaurismäki,Drama,fi,6.8,6,-0.7999999999999998,data/poster_1379.jpg,https://image.tmdb.org/t/p/original/vBn28XPBI4vOKye1NSTGghdvGoJ.jpg
+196,Back to the Future Part III,1990,Robert Zemeckis,Adventure; Comedy; Science Fiction,en,7.5,4,-3.5,data/poster_196.jpg,https://image.tmdb.org/t/p/original/crzoVQnMzIrRfHtQw0tLBirNfVg.jpg
+11104,Chungking Express,1994,Wong Kar-wai,Drama; Comedy; Romance,zh,8.0,10,2.0,data/poster_11104.jpg,https://image.tmdb.org/t/p/original/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg
+11220,Fallen Angels,1995,Wong Kar-wai,Action; Romance; Crime,zh,7.7,6,-1.7000000000000002,data/poster_11220.jpg,https://image.tmdb.org/t/p/original/yyM9BPdwttK5LKZSLvHae7QPKo1.jpg
+1368,First Blood,1982,Ted Kotcheff,Action; Thriller; Drama,en,7.5,8,0.5,data/poster_1368.jpg,https://image.tmdb.org/t/p/original/a9sa6ERZCpplbPEO7OMWE763CLD.jpg
+32520,The 8 Diagram Pole Fighter,1984,Lau Kar-leung,Action; Drama,zh,7.0,6,-1.0,data/poster_32520.jpg,https://image.tmdb.org/t/p/original/lme6eIZ12ar3fsOodNCUuVul9cq.jpg
+152603,Only Lovers Left Alive,2013,Jim Jarmusch,Drama; Romance; Fantasy,en,7.2,4,-3.2,data/poster_152603.jpg,https://image.tmdb.org/t/p/original/6siwECwpRbNX70ybF8iqZqnspGP.jpg
+144,Wings of Desire,1987,Wim Wenders,Drama; Fantasy; Romance,de,7.8,6,-1.7999999999999998,data/poster_144.jpg,https://image.tmdb.org/t/p/original/iZQs2vUeCzvS1KfZJ6uYNCGJBBV.jpg
+10835,The Killer,1989,John Woo,Action; Crime; Drama; Thriller,zh,7.6,6,-1.5999999999999996,data/poster_10835.jpg,https://image.tmdb.org/t/p/original/8hTxlSqMAHBXAh1eB69ir0BXhzE.jpg
+4235,The Sicilian Clan,1969,Henri Verneuil,Crime; Drama,fr,7.6,8,0.40000000000000036,data/poster_4235.jpg,https://image.tmdb.org/t/p/original/uVBbDPbm1H4Z9M7uZ976KFaAjDR.jpg
+26866,Cartouche,1962,Philippe de Broca,Adventure; Comedy; Romance; Action,fr,6.4,6,-0.40000000000000036,data/poster_26866.jpg,https://image.tmdb.org/t/p/original/5j6hcUIXzG8ltLk2yQeFdhJx6jA.jpg
+19562,The Magnificent One,1973,Philippe de Broca,Comedy; Romance; Action; Adventure,fr,7.0,6,-1.0,data/poster_19562.jpg,https://image.tmdb.org/t/p/original/uIGYrhZY3DOXNJAoWQHSiqs9W7S.jpg
+11047,Asterix the Gaul,1967,Ray Goossens,Family; Animation; Adventure; Comedy,fr,6.5,6,-0.5,data/poster_11047.jpg,https://image.tmdb.org/t/p/original/A2dlVs5WRmAwIPVS5vODhAOkNy7.jpg
+655,"Paris, Texas",1984,Wim Wenders,Drama,en,8.1,8,-0.09999999999999964,data/poster_655.jpg,https://image.tmdb.org/t/p/original/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg
+61226,Incorrigible,1975,Philippe de Broca,Comedy; Crime,fr,6.2,6,-0.20000000000000018,data/poster_61226.jpg,https://image.tmdb.org/t/p/original/7oebCmYVJvmG7qB46inErLLLJbX.jpg
+11710,The Enigma of Kaspar Hauser,1974,Werner Herzog,Drama; History,de,7.3,6,-1.2999999999999998,data/poster_11710.jpg,https://image.tmdb.org/t/p/original/sQMgWXrhvzHylyXCPt7myVSG96I.jpg
+41050,La Notte,1961,Michelangelo Antonioni,Drama; Romance,it,7.9,8,0.09999999999999964,data/poster_41050.jpg,https://image.tmdb.org/t/p/original/xkd7wPJSIC76scBRHCFZ85uOH5d.jpg
+1102493,Small Things Like These,2024,Tim Mielants,Drama; History,en,6.7,6,-0.7000000000000002,data/poster_1102493.jpg,https://image.tmdb.org/t/p/original/rdcO38cbWFg002nXg5QYtk7Tz4L.jpg
+653,Nosferatu,1922,F. W. Murnau,Horror; Fantasy,de,7.6,6,-1.5999999999999996,data/poster_653.jpg,https://image.tmdb.org/t/p/original/zv7J85D8CC9qYagAEhPM63CIG6j.jpg
+51092,The Organizer,1963,Mario Monicelli,Drama; Crime; Comedy,it,7.5,8,0.5,data/poster_51092.jpg,https://image.tmdb.org/t/p/original/4DSOr6HnkfgIH62alfH09YDkW2Q.jpg
+6404,Nosferatu the Vampyre,1979,Werner Herzog,Drama; Horror,de,7.3,8,0.7000000000000002,data/poster_6404.jpg,https://image.tmdb.org/t/p/original/jHKzGYwf7P34vz8MhJBTN6cnaYD.jpg
+27430,Touchez Pas au Grisbi,1954,Jacques Becker,Crime; Thriller,fr,7.2,6,-1.2000000000000002,data/poster_27430.jpg,https://image.tmdb.org/t/p/original/svG2UuJ3SPrCp8O0RGPaKbECilq.jpg
+3478,Ludwig,1973,Luchino Visconti,Drama; History,en,7.5,8,0.5,data/poster_3478.jpg,https://image.tmdb.org/t/p/original/9ruh503sW0dkIcWdTKkvY01B8rc.jpg
+117478,Two Cents Worth of Hope,1952,Renato Castellani,Comedy; Romance,it,6.4,6,-0.40000000000000036,data/poster_117478.jpg,https://image.tmdb.org/t/p/original/qTDv04Y6XbCn0uB3dxynItTaXAl.jpg
+84701,The Battle of San Pietro,1945,John Huston,War; Documentary,en,6.1,6,-0.09999999999999964,data/poster_84701.jpg,https://image.tmdb.org/t/p/original/8JmUoqqdHKfbMUcRKHdca5x6fIU.jpg
+23832,For Love and Gold,1966,Mario Monicelli,Comedy; Adventure,it,7.7,6,-1.7000000000000002,data/poster_23832.jpg,https://image.tmdb.org/t/p/original/zRdd1qYJpxKKy57ufAK4E7gi13W.jpg
+426063,Nosferatu,2024,Robert Eggers,Horror; Fantasy,en,6.7,4,-2.7,data/poster_426063.jpg,https://image.tmdb.org/t/p/original/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg
+1955,The Elephant Man,1980,David Lynch,Drama; History,en,8.1,8,-0.09999999999999964,data/poster_1955.jpg,https://image.tmdb.org/t/p/original/u0wpPYjuSt8DIe1Y3Vapnh8jcKE.jpg
+90720,The Hellbenders,1967,Sergio Corbucci,Western,it,6.6,6,-0.5999999999999996,data/poster_90720.jpg,https://image.tmdb.org/t/p/original/bdoM24jbpxMvpiS2OCjCNkJP0H8.jpg
+58658,The Day of the Owl,1968,Damiano Damiani,Drama; Crime,it,7.1,8,0.9000000000000004,data/poster_58658.jpg,https://image.tmdb.org/t/p/original/4QnOjIUR58Yficc6fuJtrJFPKOJ.jpg
+16638,El Cid,1961,Anthony Mann,Action; Drama; History; Romance; War,en,6.8,6,-0.7999999999999998,data/poster_16638.jpg,https://image.tmdb.org/t/p/original/a6DY3LDlXFUDuXm47zXTOfiisxP.jpg
+181081,The Kneeling Goddess,1947,Roberto Gavaldón,Drama; Romance; Thriller,es,6.8,6,-0.7999999999999998,data/poster_181081.jpg,https://image.tmdb.org/t/p/original/o9kCPVcyLlFe9qqPxFE42seCXB9.jpg
+61044,Compañeros,1970,Sergio Corbucci,Western; Action,it,6.5,8,1.5,data/poster_61044.jpg,https://image.tmdb.org/t/p/original/i5pRcXrVo3zcoTCV9iMIf5qgrrk.jpg
+74360,"São Paulo, Incorporated",1965,Luiz Sérgio Person,Drama,pt,8.1,8,-0.09999999999999964,data/poster_74360.jpg,https://image.tmdb.org/t/p/original/4ENjtOZc1wGuPDSKVgOLhAyb7gN.jpg
+21135,L'Eclisse,1962,Michelangelo Antonioni,Drama; Romance,it,7.6,6,-1.5999999999999996,data/poster_21135.jpg,https://image.tmdb.org/t/p/original/oXoe0Fp92Yw3mMJ9Vq0hPlaMELg.jpg
+429199,The Other Side of Hope,2017,Aki Kaurismäki,Comedy; Drama,fi,6.9,8,1.0999999999999996,data/poster_429199.jpg,https://image.tmdb.org/t/p/original/spqAX6L4YtPaCj2dnc10Tku9AU7.jpg
+31742,Il Posto,1961,Ermanno Olmi,Drama,it,7.7,8,0.2999999999999998,data/poster_31742.jpg,https://image.tmdb.org/t/p/original/wyUxfQCtcPxRzwJtFy0emtfkux8.jpg
+391,A Fistful of Dollars,1964,Sergio Leone,Western,it,7.8,8,0.20000000000000018,data/poster_391.jpg,https://image.tmdb.org/t/p/original/lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg
+241842,Dead Snow 2: Red vs. Dead,2014,Tommy Wirkola,Horror; Action; Comedy,no,6.5,2,-4.5,data/poster_241842.jpg,https://image.tmdb.org/t/p/original/raKPvj9Jw1f5KuEXa1xi3pa2omW.jpg
+804150,Cocaine Bear,2023,Elizabeth Banks,Thriller; Comedy; Crime,en,6.0,2,-4.0,data/poster_804150.jpg,https://image.tmdb.org/t/p/original/gOnmaxHo0412UVr1QM5Nekv1xPi.jpg
+549509,The Brutalist,2024,Brady Corbet,Drama,en,6.9,6,-0.9000000000000004,data/poster_549509.jpg,https://image.tmdb.org/t/p/original/vP7Yd6couiAaw9jgMd5cjMRj3hQ.jpg
+57539,The Pariah,1972,José Giovanni,Crime; Drama; Mystery,fr,6.8,4,-2.8,data/poster_57539.jpg,https://image.tmdb.org/t/p/original/zMIUKemGgDOVyXKfOTbWDvAICJd.jpg
+119806,The Other,1946,Roberto Gavaldón,Drama; Thriller,es,6.9,6,-0.9000000000000004,data/poster_119806.jpg,https://image.tmdb.org/t/p/original/wWkDNQkAVIu5Flql2pAwbiwCXuX.jpg
+1541,Thelma & Louise,1991,Ridley Scott,Drama; Crime,en,7.6,8,0.40000000000000036,data/poster_1541.jpg,https://image.tmdb.org/t/p/original/vbRAGLzbC75QfiKD1lKjmnQGuph.jpg
+8749,Hamlet Goes Business,1987,Aki Kaurismäki,Comedy; Drama,fi,6.7,6,-0.7000000000000002,data/poster_8749.jpg,https://image.tmdb.org/t/p/original/5OjVh44NDV3m8ePTt2BXMWTzlH5.jpg
+18148,Tokyo Story,1953,Yasujirō Ozu,Drama,ja,8.1,8,-0.09999999999999964,data/poster_18148.jpg,https://image.tmdb.org/t/p/original/g2YbTYKpY7N2yDSk7BfXZ18I5QV.jpg
+950387,A Minecraft Movie,2025,Jared Hess,Family; Fantasy; Comedy; Adventure,en,6.2,4,-2.2,data/poster_950387.jpg,https://image.tmdb.org/t/p/original/yFHHfHcUgGAxziP1C3lLt0q2T4s.jpg
+125698,The Dark Room,2000,Marie-Christine Questerbert,Drama,fr,4.6,6,1.4000000000000004,data/poster_125698.jpg,https://image.tmdb.org/t/p/original/2leUi0ePy8NBZge5Ya1DF1mVdpX.jpg
+12539,The Black Tulip,1964,Christian-Jaque,Adventure,fr,6.3,8,1.7000000000000002,data/poster_12539.jpg,https://image.tmdb.org/t/p/original/fYaIoQrEEz2fnJcY3KAzBsPwvF4.jpg
+40022,Caliber 9,1972,Fernando Di Leo,Crime; Thriller,it,7.5,4,-3.5,data/poster_40022.jpg,https://image.tmdb.org/t/p/original/tV5xhT0luyD1Xiebx4HXbv3sV0q.jpg
+1084736,The Count of Monte Cristo,2024,Alexandre de La Patellière; Matthieu Delaporte,Adventure; Action; Drama,fr,7.9,8,0.09999999999999964,data/poster_1084736.jpg,https://image.tmdb.org/t/p/original/sAT1P3FGhtJ68anUyJScnMu8t1l.jpg
+9474,My Name Is Nobody,1973,Tonino Valerii,Comedy; Western,it,7.3,6,-1.2999999999999998,data/poster_9474.jpg,https://image.tmdb.org/t/p/original/tJQEVI1p00Jh9TUgNEI623iu7ST.jpg
+1356342,Heartbreakers Beach Party,2024,Cameron Crowe; Phil Savenick; Doug Dowdle,Documentary; Music,en,6.2,8,1.7999999999999998,data/poster_1356342.jpg,https://image.tmdb.org/t/p/original/n4rUVZmaHCsKHG3y7vw4986xoIx.jpg
+901224,Queen of Speed,2021,Barbie MacLaurin,Documentary,en,7.2,8,0.7999999999999998,data/poster_901224.jpg,https://image.tmdb.org/t/p/original/7joRyyflptPJ7WhtHruBWKWvgGj.jpg
+387,Das Boot,1981,Wolfgang Petersen,Drama; History; War,de,8.1,10,1.9000000000000004,data/poster_387.jpg,https://image.tmdb.org/t/p/original/hNfAYNCMRthp9iruF5Q6S1z4bVA.jpg
+14626,Beau Travail,1999,Claire Denis,Drama,fr,7.2,8,0.7999999999999998,data/poster_14626.jpg,https://image.tmdb.org/t/p/original/m3FaQ55Ywk0oUBDrBVarHOcXZw6.jpg
+43231,Le Notti Bianche,1957,Luchino Visconti,Drama; Romance,it,7.5,8,0.5,data/poster_43231.jpg,https://image.tmdb.org/t/p/original/sAFR7LbXnPSjZGpG1ihSAN7vrfR.jpg
+335984,Blade Runner 2049,2017,Denis Villeneuve,Science Fiction; Drama,en,7.6,8,0.40000000000000036,data/poster_335984.jpg,https://image.tmdb.org/t/p/original/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg
+9343,Fitzcarraldo,1982,Werner Herzog,Drama; Adventure,de,7.6,8,0.40000000000000036,data/poster_9343.jpg,https://image.tmdb.org/t/p/original/oBCnYEKcg1rMhr5JjDnrRpilvDd.jpg
+1262960,Bico,2004,Aki Kaurismäki,Documentary,fi,7.2,8,0.7999999999999998,data/poster_1262960.jpg,https://image.tmdb.org/t/p/original/1WWMUkXu70aDvH0QnTRxfrmurps.jpg
+20108,Au Hasard Balthazar,1966,Robert Bresson,Drama,fr,7.6,8,0.40000000000000036,data/poster_20108.jpg,https://image.tmdb.org/t/p/original/lkLO1HDzzaXpTXtAgnGpVqIQkvF.jpg
+666,Central Station,1998,Walter Salles,Drama,pt,8.1,10,1.9000000000000004,data/poster_666.jpg,https://image.tmdb.org/t/p/original/zJvp7XjQ2LhPbDVYhFXyucs40vR.jpg
+55848,Lancelot of the Lake,1974,Robert Bresson,Drama; Romance; History,fr,6.3,6,-0.2999999999999998,data/poster_55848.jpg,https://image.tmdb.org/t/p/original/mF5BQro2PC7YG4XY6i70jwXOzbl.jpg
+137106,The Lego Movie,2014,Phil Lord; Christopher Miller,Animation; Family; Adventure; Comedy; Fantasy,en,7.4,8,0.5999999999999996,data/poster_137106.jpg,https://image.tmdb.org/t/p/original/lbctonEnewCYZ4FYoTZhs8cidAl.jpg
+1116,The Wind That Shakes the Barley,2006,Ken Loach,Drama; War,en,7.3,8,0.7000000000000002,data/poster_1116.jpg,https://image.tmdb.org/t/p/original/yCb4LweL6U7KTgSda3Wb7vHiA9J.jpg
+73532,Le Havre,2011,Aki Kaurismäki,Drama; Comedy,fr,7.0,8,1.0,data/poster_73532.jpg,https://image.tmdb.org/t/p/original/zBmY6X1hO1MKDj2bNXZ17Q6RDVJ.jpg
+11222,The American Friend,1977,Wim Wenders,Drama; Thriller; Crime,de,7.1,10,2.9000000000000004,data/poster_11222.jpg,https://image.tmdb.org/t/p/original/pBi7QjQJbyEKK7Y5B1vHaEaO3BS.jpg
+258,Bed and Board,1970,François Truffaut,Comedy; Drama; Romance,fr,7.1,8,0.9000000000000004,data/poster_258.jpg,https://image.tmdb.org/t/p/original/s9R5wKbrB9SfOG1FzbICbOsssX8.jpg
+335,Once Upon a Time in the West,1968,Sergio Leone,Drama; Western,it,8.3,10,1.6999999999999993,data/poster_335.jpg,https://image.tmdb.org/t/p/original/qbYgqOczabWNn2XKwgMtVrntD6P.jpg
+49049,Dredd,2012,Pete Travis,Action; Science Fiction,en,6.9,6,-0.9000000000000004,data/poster_49049.jpg,https://image.tmdb.org/t/p/original/wLx65gtGVnUFCxceHWGszcruCZj.jpg
+20271,Divorce Italian Style,1961,Pietro Germi,Comedy; Crime,it,7.9,8,0.09999999999999964,data/poster_20271.jpg,https://image.tmdb.org/t/p/original/vZbdSpUFyFiDBBTY0AiSrN9f303.jpg
+89785,Yesterday Girl,1966,Alexander Kluge,Drama,de,6.5,8,1.5,data/poster_89785.jpg,https://image.tmdb.org/t/p/original/jNZE31JyFxGWbjgQ3ThAsFtGgfW.jpg
+960206,Godland,2022,Hlynur Pálmason,Drama,da,6.7,8,1.2999999999999998,data/poster_960206.jpg,https://image.tmdb.org/t/p/original/s0cWPhzpKJ4kspaleMcOduHBFBw.jpg
+42790,Seduced and Abandoned,1964,Pietro Germi,Comedy; Drama,it,7.7,8,0.2999999999999998,data/poster_42790.jpg,https://image.tmdb.org/t/p/original/5kmSfkHFaP4kQcoRnSHuxHmvfxg.jpg
+204,The Wages of Fear,1953,Henri-Georges Clouzot,Drama; Thriller; Adventure,fr,8.0,8,0.0,data/poster_204.jpg,https://image.tmdb.org/t/p/original/sNOvIp4X0fmCMfgEs2ww5IyMgFm.jpg
+74349,Antonio das Mortes,1969,Glauber Rocha,Western,pt,6.7,6,-0.7000000000000002,data/poster_74349.jpg,https://image.tmdb.org/t/p/original/fOoqqn5A2XoPLblvAPpujRonzZm.jpg
+1594,A Shot in the Dark,1964,Blake Edwards,Comedy; Mystery; Crime,en,7.2,8,0.7999999999999998,data/poster_1594.jpg,https://image.tmdb.org/t/p/original/pR6tNqNLYIbRRYC5TFKWVWaVvvK.jpg
+11843,The Return of the Pink Panther,1975,Blake Edwards,Comedy; Crime; Mystery,en,6.8,6,-0.7999999999999998,data/poster_11843.jpg,https://image.tmdb.org/t/p/original/cDi6lHXmY12SxtjcP6IdK7mB3W1.jpg
+760,The Mad Adventures of Rabbi Jacob,1973,Gérard Oury,Comedy,fr,7.4,6,-1.4000000000000004,data/poster_760.jpg,https://image.tmdb.org/t/p/original/oYuCFxS2BGCHNGuv9No0GoP2DZf.jpg
+34866,Mafioso,1962,Alberto Lattuada,Crime; Drama; Comedy,it,7.6,6,-1.5999999999999996,data/poster_34866.jpg,https://image.tmdb.org/t/p/original/36abgVBo67TI2rPEIWqMRh3oQ1Z.jpg
+954,Mission: Impossible,1996,Brian De Palma,Adventure; Action; Thriller,en,7.0,4,-3.0,data/poster_954.jpg,https://image.tmdb.org/t/p/original/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg
+1871,Fantomas,1964,André Hunebelle,Comedy; Crime; Adventure,fr,6.8,6,-0.7999999999999998,data/poster_1871.jpg,https://image.tmdb.org/t/p/original/eBg2ka0vAHZEwIWAaIYcDVp0wPx.jpg
+934,Rififi,1955,Jules Dassin,Crime; Thriller; Drama,fr,7.8,8,0.20000000000000018,data/poster_934.jpg,https://image.tmdb.org/t/p/original/heVdAFNZUxXVmO6jiJcEHCvI5lK.jpg
+11698,Stroszek,1977,Werner Herzog,Drama,de,7.3,8,0.7000000000000002,data/poster_11698.jpg,https://image.tmdb.org/t/p/original/wDq9ytRxoVpICRcx1BvagmXhd4t.jpg
+274862,The Lego Ninjago Movie,2017,Charlie Bean; Bob Logan; Paul Fisher,Animation; Comedy; Adventure; Action; Family,en,6.5,4,-2.5,data/poster_274862.jpg,https://image.tmdb.org/t/p/original/vUo0pNXGhp2ffTJxiStWt6fHL7F.jpg
+61765,Up to His Ears,1965,Philippe de Broca,Comedy; Adventure,fr,7.0,4,-3.0,data/poster_61765.jpg,https://image.tmdb.org/t/p/original/2h1adpIPl82aygyO3BPDyALAEey.jpg
+218,The Terminator,1984,James Cameron,Action; Thriller; Science Fiction,en,7.7,6,-1.7000000000000002,data/poster_218.jpg,https://image.tmdb.org/t/p/original/qvktm0BHcnmDpul4Hz01GIazWPr.jpg
+25538,Yi Yi,2000,Edward Yang,Drama,zh,8.0,10,2.0,data/poster_25538.jpg,https://image.tmdb.org/t/p/original/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg
+10949,Oliver Twist,1948,David Lean,Drama,en,7.6,6,-1.5999999999999996,data/poster_10949.jpg,https://image.tmdb.org/t/p/original/wkMdDqXI58MuW99wi9kotC8kCVM.jpg
+1093,Elevator to the Gallows,1958,Louis Malle,Crime; Drama; Thriller,fr,7.6,8,0.40000000000000036,data/poster_1093.jpg,https://image.tmdb.org/t/p/original/jgeZS97po2luaeElfUh07VAbVfV.jpg
+4680,Two Men in Town,1973,José Giovanni,Crime; Drama,fr,7.1,8,0.9000000000000004,data/poster_4680.jpg,https://image.tmdb.org/t/p/original/tG1hvv3MCeabwubKMzyHRYAfrs8.jpg
+642,Butch Cassidy and the Sundance Kid,1969,George Roy Hill,Western; Crime; Drama,en,7.6,8,0.40000000000000036,data/poster_642.jpg,https://image.tmdb.org/t/p/original/gFmmykF1Ym3OGzENo50nZQaD1dx.jpg
+10235,Alexander Nevsky,1938,Sergei Eisenstein; Dmitriy Vasilev,Drama; History; War,ru,7.1,6,-1.0999999999999996,data/poster_10235.jpg,https://image.tmdb.org/t/p/original/lsTJYStIsnddwioD1L4FEmwj4Cx.jpg
+378,Raising Arizona,1987,Joel Coen,Comedy; Crime,en,7.1,6,-1.0999999999999996,data/poster_378.jpg,https://image.tmdb.org/t/p/original/niKyjOqiB4XVl0BqgKTHIlHOCeF.jpg
+12268,The Pink Panther Strikes Again,1976,Blake Edwards,Comedy; Crime,en,6.9,8,1.0999999999999996,data/poster_12268.jpg,https://image.tmdb.org/t/p/original/GGCch9LNAKwp4ZADAcNz1hd1dn.jpg
+12776,Johnny Stecchino,1991,Roberto Benigni,Comedy,it,7.3,8,0.7000000000000002,data/poster_12776.jpg,https://image.tmdb.org/t/p/original/5scWsRsH5MUJEgXB52w0fM6I2gM.jpg
+1651,Mississippi Mermaid,1969,François Truffaut,Romance; Drama; Crime; Thriller,fr,6.6,6,-0.5999999999999996,data/poster_1651.jpg,https://image.tmdb.org/t/p/original/l2jsT4bWzGZry34x4k5eNiSquhv.jpg
+838154,Hit the Road,2021,Panah Panahi,Comedy; Drama,fa,6.8,8,1.2000000000000002,data/poster_838154.jpg,https://image.tmdb.org/t/p/original/vJziqfgyEmY1kimb1vbMqEJdYKI.jpg
+672208,A Hero,2021,Asghar Farhadi,Drama,fa,7.3,8,0.7000000000000002,data/poster_672208.jpg,https://image.tmdb.org/t/p/original/5VBPRWW13OJoiLA6suLofnjLKou.jpg
+25251,Borsalino,1970,Jacques Deray,Crime; Comedy; Drama,fr,6.9,6,-0.9000000000000004,data/poster_25251.jpg,https://image.tmdb.org/t/p/original/yYmYPRswLysH9D1Qvy7diumFXG2.jpg
+75733,Perceval,1978,Éric Rohmer,Drama; Romance; History,fr,7.1,8,0.9000000000000004,data/poster_75733.jpg,https://image.tmdb.org/t/p/original/hvywz6133UMPfKRVcMWav151Ci5.jpg
+42661,The Vikings,1958,Richard Fleischer,Adventure; History; Action,en,7.0,6,-1.0,data/poster_42661.jpg,https://image.tmdb.org/t/p/original/fagWQmo7VZkjtMchqCu9jR7d6fK.jpg
+11898,Kind Hearts and Coronets,1949,Robert Hamer,Comedy; Crime,en,7.6,8,0.40000000000000036,data/poster_11898.jpg,https://image.tmdb.org/t/p/original/eBvpyRjD3DcCsWgdV6Y9oqPS7dO.jpg
+11527,Excalibur,1981,John Boorman,Adventure; Fantasy,en,7.0,4,-3.0,data/poster_11527.jpg,https://image.tmdb.org/t/p/original/cTWF6zkr5mUOnheowKODIijWYcN.jpg
+289,Casablanca,1942,Michael Curtiz,Drama; Romance,en,8.1,8,-0.09999999999999964,data/poster_289.jpg,https://image.tmdb.org/t/p/original/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg
+37659,When You're Strange,2009,Tom DiCillo,Documentary; Music,en,7.3,4,-3.3,data/poster_37659.jpg,https://image.tmdb.org/t/p/original/yd5X8f1mt13ETAWLI7dp0MEEZLL.jpg
+12573,A Serious Man,2009,Joel Coen; Ethan Coen,Comedy; Drama,en,6.7,8,1.2999999999999998,data/poster_12573.jpg,https://image.tmdb.org/t/p/original/5gGxDS8WmrebPlMHexVS8EVehiP.jpg
+120,The Lord of the Rings: The Fellowship of the Ring,2001,Peter Jackson,Adventure; Fantasy; Action,en,8.5,10,1.5,data/poster_120.jpg,https://image.tmdb.org/t/p/original/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg
+48035,Ordet,1955,Carl Theodor Dreyer,Drama,da,7.9,10,2.0999999999999996,data/poster_48035.jpg,https://image.tmdb.org/t/p/original/c9Oef9uQEuadZlnvv8hphRmTIgx.jpg
+446159,Bacurau,2019,Kleber Mendonça Filho; Juliano Dornelles,Mystery; Western; Thriller,pt,7.6,6,-1.5999999999999996,data/poster_446159.jpg,https://image.tmdb.org/t/p/original/tBa4zMGzZUco26XT3WfZZCwQ76i.jpg
+947,Lawrence of Arabia,1962,David Lean,Adventure; History; War,en,8.0,8,0.0,data/poster_947.jpg,https://image.tmdb.org/t/p/original/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg
+49321,Brancaleone at the Crusades,1970,Mario Monicelli,Comedy; Adventure,it,7.2,6,-1.2000000000000002,data/poster_49321.jpg,https://image.tmdb.org/t/p/original/4rEwjGJJfKiyykcNAYV2lUZqrnZ.jpg
+26302,The Color of Pomegranates,1969,Sergei Parajanov,History,hy,7.3,6,-1.2999999999999998,data/poster_26302.jpg,https://image.tmdb.org/t/p/original/rMUbQf7RgsYgQ47AFf1wpoSt4dX.jpg
+269,Breathless,1960,Jean-Luc Godard,Drama; Crime; Romance,fr,7.5,6,-1.5,data/poster_269.jpg,https://image.tmdb.org/t/p/original/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg
+52761,Daisy Town,1971,René Goscinny; Morris,Animation; Comedy; Western,fr,6.9,6,-0.9000000000000004,data/poster_52761.jpg,https://image.tmdb.org/t/p/original/hKu2GtcbT95cH1O8BHbJOuIQgOu.jpg
+45211,Face to Face,1967,Sergio Sollima,Western,it,7.0,6,-1.0,data/poster_45211.jpg,https://image.tmdb.org/t/p/original/tvvCChgjwqyzwcrHtqG1hMNlfv2.jpg
+976893,Perfect Days,2023,Wim Wenders,Drama,ja,7.8,6,-1.7999999999999998,data/poster_976893.jpg,https://image.tmdb.org/t/p/original/tvUHVSTJV9ITON3oyHaWp7oaAc8.jpg
+44264,True Grit,2010,Ethan Coen; Joel Coen,Drama; Adventure; Western,en,7.3,8,0.7000000000000002,data/poster_44264.jpg,https://image.tmdb.org/t/p/original/tCrB8pcjadZjsDk7rleGJaIv78k.jpg
+42617,Burn!,1969,Gillo Pontecorvo,History; Drama; War,it,6.8,8,1.2000000000000002,data/poster_42617.jpg,https://image.tmdb.org/t/p/original/4acIkXLazbf8LzduL9kj5f7q65q.jpg
+105703,The Boys from Fengkuei,1983,Hou Hsiao-hsien,Drama,zh,7.2,6,-1.2000000000000002,data/poster_105703.jpg,https://image.tmdb.org/t/p/original/r6evRAtqfodrY9eytNt7Oc7gg0a.jpg
+11842,Red Sun,1971,Terence Young,Western,fr,6.8,6,-0.7999999999999998,data/poster_11842.jpg,https://image.tmdb.org/t/p/original/hDQyx0N8J5OJMJYpJLIX0SkKwT4.jpg
+975324,Afternoons of Solitude,2024,Albert Serra,Documentary,es,6.9,8,1.0999999999999996,data/poster_975324.jpg,https://image.tmdb.org/t/p/original/uxmv9ySlP0KKiGZcWsU0wzy9goL.jpg
+429,"The Good, the Bad and the Ugly",1966,Sergio Leone,Western,it,8.5,10,1.5,data/poster_429.jpg,https://image.tmdb.org/t/p/original/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg
+121,The Lord of the Rings: The Two Towers,2002,Peter Jackson,Adventure; Fantasy; Action,en,8.4,10,1.5999999999999996,data/poster_121.jpg,https://image.tmdb.org/t/p/original/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg
+537996,The Ballad of Buster Scruggs,2018,Joel Coen; Ethan Coen,Western; Comedy,en,7.1,8,0.9000000000000004,data/poster_537996.jpg,https://image.tmdb.org/t/p/original/voxl654m7p36y8FLu8oQD7dfwwK.jpg
+76341,Mad Max: Fury Road,2015,George Miller,Action; Adventure; Science Fiction,en,7.6,8,0.40000000000000036,data/poster_76341.jpg,https://image.tmdb.org/t/p/original/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg
+9610,Conan the Destroyer,1984,Richard Fleischer,Adventure; Fantasy; Action,en,6.1,4,-2.0999999999999996,data/poster_9610.jpg,https://image.tmdb.org/t/p/original/m5i7S46DT1ESy7URkh2l92awGRr.jpg
+1628,Jules and Jim,1962,François Truffaut,Drama; Romance,fr,7.5,8,0.5,data/poster_1628.jpg,https://image.tmdb.org/t/p/original/bVcbwamrYlLzctaOz3f9RTCsIEH.jpg
+11513,Cobra Verde,1987,Werner Herzog,Adventure; Drama,de,6.9,6,-0.9000000000000004,data/poster_11513.jpg,https://image.tmdb.org/t/p/original/5Cce5ZgJ9yyDqCmwAi6mcULfIop.jpg
+2503,The Bourne Ultimatum,2007,Paul Greengrass,Action; Drama; Mystery; Thriller,en,7.5,6,-1.5,data/poster_2503.jpg,https://image.tmdb.org/t/p/original/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg
+60773,Bay of Angels,1963,Jacques Demy,Romance; Drama,fr,6.7,8,1.2999999999999998,data/poster_60773.jpg,https://image.tmdb.org/t/p/original/7gMfVJur6DgujNyt1297GIGYMwJ.jpg
+907,Doctor Zhivago,1965,David Lean,Drama; Romance; War,en,7.6,4,-3.5999999999999996,data/poster_907.jpg,https://image.tmdb.org/t/p/original/r0Iv2BiCFYDnzc6uU1q3AJ56igT.jpg
+33336,Taxi for Tobruk,1961,Denys de La Patellière,History; Drama; War,fr,7.1,8,0.9000000000000004,data/poster_33336.jpg,https://image.tmdb.org/t/p/original/2J7eq4oqKt9YrSTQW2SJXkeHcAm.jpg
+26252,Pépé le Moko,1937,Julien Duvivier,Drama; Crime; Romance,fr,7.2,8,0.7999999999999998,data/poster_26252.jpg,https://image.tmdb.org/t/p/original/y6FTSnCSBVJVPa7M1LuVroLN0ag.jpg
+22014,Our Father,2002,Mahamat-Saleh Haroun,Drama,ar,6.1,6,-0.09999999999999964,data/poster_22014.jpg,https://image.tmdb.org/t/p/original/hoMRVQIEc8TNMG2AEEn54t0OUL6.jpg
+667935,There Is No Evil,2020,Mohammad Rasoulof,Drama,fa,7.4,8,0.5999999999999996,data/poster_667935.jpg,https://image.tmdb.org/t/p/original/AmMUP11ZWRqR08DmyigNmbG8Sit.jpg
+857,Saving Private Ryan,1998,Steven Spielberg,War; Drama; History,en,8.2,8,-0.1999999999999993,data/poster_857.jpg,https://image.tmdb.org/t/p/original/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg
+20778,Le Doulos,1962,Jean-Pierre Melville,Drama; Thriller; Crime,fr,7.4,8,0.5999999999999996,data/poster_20778.jpg,https://image.tmdb.org/t/p/original/f8Su2mIJ5PyL2NkkrYnswX5IydV.jpg
+50166,Lucky Luke: The Ballad of the Daltons,1978,Pierre Watrin; Morris; René Goscinny; Henri Gruel,Family; Animation; Comedy; Western,fr,6.7,8,1.2999999999999998,data/poster_50166.jpg,https://image.tmdb.org/t/p/original/9clh0TPInNtDjnBYdbTxsOf64Ga.jpg
+65573,In the Name of the Italian People,1971,Dino Risi,Comedy; Drama; Crime,it,7.2,6,-1.2000000000000002,data/poster_65573.jpg,https://image.tmdb.org/t/p/original/e5reonxsH0Dxti5TZ1qi7qGt11G.jpg
+55398,Inspector Palmu's Error,1960,Matti Kassila,Comedy; Crime,fi,7.0,6,-1.0,data/poster_55398.jpg,https://image.tmdb.org/t/p/original/ae22krh0RuhMDTsvOwwdS7YpxDX.jpg
+2593,The Fire Within,1963,Louis Malle,Drama,fr,7.6,6,-1.5999999999999996,data/poster_2593.jpg,https://image.tmdb.org/t/p/original/c6u8pG1nZvy9scdTW4C3tuyTXdM.jpg
+55823,The Great War,1959,Mario Monicelli,Comedy; War; Drama,it,8.1,8,-0.09999999999999964,data/poster_55823.jpg,https://image.tmdb.org/t/p/original/aDvKsUb5y7GMNMz2HHNtuGww5t8.jpg
+1829,The Story of Adèle H.,1975,François Truffaut,Drama; History,fr,7.0,8,1.0,data/poster_1829.jpg,https://image.tmdb.org/t/p/original/ymzUeHZP5SguHeyx28aN3PLBReA.jpg
+2994,Danger: Diabolik,1968,Mario Bava,Action; Comedy; Crime; Thriller,it,6.3,6,-0.2999999999999998,data/poster_2994.jpg,https://image.tmdb.org/t/p/original/ozU1Qgu3CqWg2MWz8God3P6PoF3.jpg
+12704,Ishtar,1987,Elaine May,Comedy; Adventure,en,4.6,6,1.4000000000000004,data/poster_12704.jpg,https://image.tmdb.org/t/p/original/2n6cDGd84I1KvCeYlTju7MBC9sN.jpg
+13101,Heart of Stone,1950,Paul Verhoeven,Family; Drama; Fantasy,de,6.2,8,1.7999999999999998,data/poster_13101.jpg,https://image.tmdb.org/t/p/original/wlkYm9ekfjqqxxSXx0JSvpflt1l.jpg
+16662,The Big Gundown,1967,Sergio Sollima,Western,it,7.2,8,0.7999999999999998,data/poster_16662.jpg,https://image.tmdb.org/t/p/original/a03mr7GwtyTz8EvmZYcugOBH7hN.jpg
+81831,The Boom,1963,Vittorio De Sica,Comedy,it,6.9,6,-0.9000000000000004,data/poster_81831.jpg,https://image.tmdb.org/t/p/original/osvbQlIPhIEAVT7kHy1govIZEH3.jpg
+179144,The Great Beauty,2013,Paolo Sorrentino,Drama,it,7.5,4,-3.5,data/poster_179144.jpg,https://image.tmdb.org/t/p/original/7suf0vaQfv5E7X1GVh4HJwK90yo.jpg
+256663,The Moon Has Risen,1955,Kinuyo Tanaka,Drama; Romance; Comedy,ja,7.3,6,-1.2999999999999998,data/poster_256663.jpg,https://image.tmdb.org/t/p/original/hIuPZHNs7aq08o7HNan1kitfMNE.jpg
+1368337,The Odyssey,2026,Christopher Nolan,Adventure; Action; Fantasy,en,8.0,6,-2.0,data/poster_1368337.jpg,https://image.tmdb.org/t/p/original/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg
+4339,The Nasty Girl,1990,Michael Verhoeven,Comedy; Drama,de,6.7,8,1.2999999999999998,data/poster_4339.jpg,https://image.tmdb.org/t/p/original/N5F5WM2bNmoWaVQ3yFYQpneQjG.jpg
+481432,Happy as Lazzaro,2018,Alice Rohrwacher,Drama; Fantasy,it,7.4,8,0.5999999999999996,data/poster_481432.jpg,https://image.tmdb.org/t/p/original/j4x1O6G0cbchHQwNsEZ0DntOJMJ.jpg
+3090,The Treasure of the Sierra Madre,1948,John Huston,Adventure; Drama; Western,en,8.0,8,0.0,data/poster_3090.jpg,https://image.tmdb.org/t/p/original/pWcst7zVbi8Z8W6GFrdNE7HHRxL.jpg
+434050,Symphony for a Massacre,1963,Jacques Deray,Crime; Drama,fr,6.8,8,1.2000000000000002,data/poster_434050.jpg,https://image.tmdb.org/t/p/original/wW8UkGHoJcOJr0MtSYPV5TXbkCm.jpg
+11688,The Emperor's New Groove,2000,Mark Dindal,Adventure; Animation; Comedy; Family; Fantasy,en,7.6,6,-1.5999999999999996,data/poster_11688.jpg,https://image.tmdb.org/t/p/original/wwbgkXQBEKtnyIJapk6gUgWkVw8.jpg
+40427,Crimson Gold,2003,Jafar Panahi,Drama; Crime,fa,7.0,6,-1.0,data/poster_40427.jpg,https://image.tmdb.org/t/p/original/o8MFZIqtcCyo2J1cCnpVfGa6i66.jpg
+11577,Pat Garrett & Billy the Kid,1973,Sam Peckinpah,Western; Drama; History,en,7.2,6,-1.2000000000000002,data/poster_11577.jpg,https://image.tmdb.org/t/p/original/o0LXWfTXoDOoeYzZw0u1KmZhVIL.jpg
+128831,Letter from Siberia,1957,Chris Marker,Documentary,fr,7.0,6,-1.0,data/poster_128831.jpg,https://image.tmdb.org/t/p/original/aSo8zaGNSDrjWgyhEA0lTO7IwdL.jpg
+9461,Enter the Dragon,1973,Robert Clouse,Action,en,7.4,4,-3.4000000000000004,data/poster_9461.jpg,https://image.tmdb.org/t/p/original/vtoCU1PfAZSNTgt6uXnBOTLfpOk.jpg
+146,"Crouching Tiger, Hidden Dragon",2000,Ang Lee,Romance; Drama; Action,zh,7.4,8,0.5999999999999996,data/poster_146.jpg,https://image.tmdb.org/t/p/original/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg
+79,Hero,2002,Zhang Yimou,Drama; Adventure; Action; History,zh,7.5,6,-1.5,data/poster_79.jpg,https://image.tmdb.org/t/p/original/1NBtOH3KPU9UUp1vzVHJ8qzdW88.jpg
+10839,Cross of Iron,1977,Sam Peckinpah,Drama; Action; History; War,en,7.1,4,-3.0999999999999996,data/poster_10839.jpg,https://image.tmdb.org/t/p/original/fR6pqh5aFn0fawsn7sR2zC15swx.jpg
+661,The Marriage of Maria Braun,1979,Rainer Werner Fassbinder,Drama,de,7.4,8,0.5999999999999996,data/poster_661.jpg,https://image.tmdb.org/t/p/original/tXjZEzlf4WQwZ4Dt53gXeJVuO7p.jpg
+9550,House of Flying Daggers,2004,Zhang Yimou,Adventure; Drama; Action,zh,7.3,4,-3.3,data/poster_9550.jpg,https://image.tmdb.org/t/p/original/93feGsGiCtG5ymrRcErUgBsdo6v.jpg
+1629,La Chinoise,1967,Jean-Luc Godard,Drama; Comedy,fr,7.0,8,1.0,data/poster_1629.jpg,https://image.tmdb.org/t/p/original/hfGzYErvwi8hB38kCsSNy6OjdPv.jpg
+8095,Cleopatra,1963,Joseph L. Mankiewicz,Drama; History; Romance,en,7.1,6,-1.0999999999999996,data/poster_8095.jpg,https://image.tmdb.org/t/p/original/bj7rUGUewofA9cpHt1h36gvDFfy.jpg
+79423,Valparaiso,1963,Joris Ivens,Documentary,fr,7.0,8,1.0,data/poster_79423.jpg,https://image.tmdb.org/t/p/original/meaV1OEdBgFt0iQ3NVoGr9mv1cN.jpg
+27523,Salvatore Giuliano,1962,Francesco Rosi,Crime; Drama; History,it,7.5,8,0.5,data/poster_27523.jpg,https://image.tmdb.org/t/p/original/uaFTCD0y2MEccTFyHOHj6IrwyZ.jpg
+1437696,Fatherland,2026,Paweł Pawlikowski,Drama; History,pl,7.0,10,3.0,data/poster_1437696.jpg,https://image.tmdb.org/t/p/original/e3W8lQoCwORK8H8bYKaDe5pW9Xy.jpg
+10728,Faust,1926,F. W. Murnau,Fantasy; Drama; Horror,de,7.9,8,0.09999999999999964,data/poster_10728.jpg,https://image.tmdb.org/t/p/original/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg
+17897,The Golden Voyage of Sinbad,1973,Gordon Hessler,Action; Adventure; Drama; Fantasy; Family,en,6.7,4,-2.7,data/poster_17897.jpg,https://image.tmdb.org/t/p/original/2DQPnuAjD7H4ae6BeBAVhu9RLWa.jpg
